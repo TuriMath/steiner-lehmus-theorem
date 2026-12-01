@@ -1,0 +1,14 @@
+{
+  "slug": "SteinerLehmus",
+  "issue": "TuriMath/steiner-lehmus-theorem#1",
+  "tier": 3,
+  "source": "Lehmus 1840 / Steiner; Coxeter & Greitzer, Geometry Revisited, §1.5",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["InnerProductGeometry.cos_angle", "InnerProductGeometry.inner_eq_mul_norm_iff_angle_eq_zero", "EuclideanGeometry.collinear_iff_eq_or_eq_or_angle_eq_zero_or_angle_eq_pi", "Wbtw.collinear", "norm_sub_sq_real", "real_inner_le_norm", "AffineMap.lineMap_apply"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Algebraic proof. Cosine equality at the bisector gives the bisector theorem ((1-t)c = ta, since ca - <p,q> > 0 by non-collinearity); then |BD|^2 (a+c)^2 = 2ac(ac+m) and law of cosines turn BD=CE into (c-b)*a*K = 0 with K>0 (no triangle inequality needed). Needs D != B, from Wbtw + non-collinear. First in Lean (search by Hilbert 2026-12-01); Coq/Isabelle not checked."
+}
