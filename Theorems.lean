@@ -2,3 +2,4 @@
 import Theorems.SteinerLehmus.A
 import Theorems.SteinerLehmus.B
 import Theorems.SteinerLehmus.Equiv
+import Theorems.SteinerLehmus.Proof
