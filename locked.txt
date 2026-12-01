@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+3449daedb2bf06f6fe10a9cca6f3bb28094592401454d7e467c0ff7b3bbd550c  Theorems/SteinerLehmus/A.lean
+7b9bf1813eb42e91a5f01af4f26b11b49372b017f2b30ea3b55e559b82fe18f4  Theorems/SteinerLehmus/B.lean
+fb7768ab40651b58fb3ed3662c2f5656fd554cf83ab16da5f135c6b801b7e91e  Theorems/SteinerLehmus/Equiv.lean
